@@ -209,17 +209,21 @@ a:hover {
   border-radius: 10px;
 }
 
-/* Handwritten Sticker Accent */
+/* Sticker Pill Accent */
 .sticker {
-  font-family: "Caveat Brush", cursive;
-  display: inline-block;
+  font-family: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   background: var(--pretzel-gold);
-  color: var(--ink);
-  padding: 4px 12px;
+  color: #1E160F;
+  padding: 7px 16px;
   border-radius: 999px;
-  font-size: 1rem;
-  letter-spacing: 0.02em;
-  border: 1.5px solid var(--ink);
+  font-size: 0.92rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  border: 2px solid var(--ink);
   box-shadow: 2px 3px 0 rgba(43, 33, 24, 0.85);
 }
 
