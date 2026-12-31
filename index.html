@@ -1,83 +1,423 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>German with Rex - App Download</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background-color: #f9f9f9;
-            margin: 0;
-            padding: 0;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Học Tiếng Đức cùng Rex: A1-C2 — Truyện AI, Goethe &amp; Ausbildung</title>
+  <meta name="description" content="Tự học tiếng Đức bằng tiếng Việt từ A1–C2 cùng chú chó Rex! Tạo truyện AI (Bệnh viện, Nhà hàng, Nhà máy) có giọng đọc karaoke, luyện đề Goethe B1/B2, phát âm de-DE, Widget từ vựng &amp; cẩm nang Ausbildung." />
 
-        .container {
-            padding: 20px;
-        }
+  <!-- Open Graph / Social Share -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Học Tiếng Đức cùng Rex: A1-C2 — Truyện AI, Goethe &amp; Ausbildung" />
+  <meta property="og:description" content="Tạo truyện tiếng Đức AI theo bối cảnh thực tế có giọng đọc karaoke, giải thích tiếng Việt, luyện đề Goethe B1/B2 &amp; Widget từ vựng miễn phí mỗi ngày trên iOS." />
+  <meta property="og:image" content="assets/app-icon.png" />
+  <meta property="og:url" content="https://diepchilykieu.github.io/germanwithrex/" />
+  <meta name="apple-itunes-app" content="app-id=6745645182" />
 
-        h1 {
-            color: #FF6347;
-            font-size: 48px;
-            margin: 20px 0;
-        }
-
-        h2 {
-            color: #32CD32;
-            font-size: 36px;
-            margin: 10px 0 30px;
-        }
-
-        .app-image {
-            width: 300px;
-            margin-bottom: 30px;
-        }
-
-        .download-button {
-            display: inline-block;
-            margin: 20px 0;
-        }
-
-        .download-button img {
-            width: 200px;
-            height: auto;
-        }
-
-        .contact-info {
-            font-size: 14px;
-            color: #333;
-            margin-top: 30px;
-        }
-
-        .contact-info a {
-            color: #000;
-            text-decoration: none;
-        }
-    </style>
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Caveat+Brush&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
+<body class="lang-vi">
+  <div class="bavarian-ribbon" aria-hidden="true"></div>
 
-<body>
-    <div class="container">
-        <h1>German with Rex</h1>
-        <h2>German with Rex – Create Your Own Story. Learn German Naturally.
-          German with Rex makes learning German easy and fun by letting you create your own personalized stories.
-          </h2>
-        <img src="https://diepchilykieu.github.io/germanwithrex/appIconthumb.png" alt="German with Rex Screenshot"
-            style="display: block; margin: 0 auto; max-width: 100%; margin-bottom: 20px;">
-        <h2>Choose a character, pick a scene, and generate a short German story that’s made just for you. Every day, you can create new stories based on your age and learning level — with simple grammar, useful vocabulary, and everyday language.</h2>
-        <div style="text-align: center;">
-            <a href="https://apps.apple.com/us/app/german-with-rex/id6745645182">
-                <img src="https://diepchilykieu.github.io/funyloto/downloadApple.png" alt="Download on the App Store"
-                    style="max-width: 200px; width: 100%;">
-            </a>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/app-icon.png" alt="German with Rex Icon" />
+        <span data-lang="vi">Học Tiếng Đức cùng Rex</span>
+        <span data-lang="en">German with Rex</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features"><span data-lang="vi">Tính năng</span><span data-lang="en">Features</span></a>
+        <a href="#pricing"><span data-lang="vi">Bảng giá</span><span data-lang="en">Pricing</span></a>
+        <a href="#faq">FAQ</a>
+        <a href="PrivacyPolicy.html"><span data-lang="vi">Bảo mật</span><span data-lang="en">Privacy</span></a>
+        <a href="TermOfService.html"><span data-lang="vi">Điều khoản</span><span data-lang="en">Terms</span></a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-set-lang="vi">VI</button>
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
         </div>
-        <p class="contact-info">
-            Need help? Have some feedback? Reach out to us at
-              <a href="mailto:diepchilykieu@gmail.com" style="color: blue;">diepchilykieu@gmail.com</a>
-        </p>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6745645182" target="_blank" rel="noopener">
+          <span data-lang="vi">Tải iOS</span>
+          <span data-lang="en">Get iOS App</span>
+        </a>
+      </div>
     </div>
-</body>
+  </header>
 
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill-badge">
+            🇩🇪 <span data-lang="vi">Trình độ A1–C2 • Song ngữ Việt–Anh • Chuẩn bị Ausbildung</span>
+            <span data-lang="en">CEFR A1–C2 • Bilingual EN &amp; VI • Built for Ausbildung</span>
+          </span>
+
+          <h1 data-lang="vi">
+            Học tiếng Đức qua <span class="highlight">truyện AI</span> — dễ nhớ, không khô khan!
+          </h1>
+          <h1 data-lang="en">
+            Learn German through <span class="highlight">AI stories</span> — not boring drills!
+          </h1>
+
+          <p class="hero-lead" data-lang="vi">
+            Đồng hành cùng chú chó Rex để tạo câu chuyện theo bối cảnh thực tế (Bệnh viện, Nhà hàng, Nhà máy…), nghe giọng đọc tô sáng từng từ kiểu karaoke, luyện đề Goethe Đọc &amp; Nghe chấm điểm ngay và ghim từ vựng lên Widget màn hình chính iPhone.
+          </p>
+          <p class="hero-lead" data-lang="en">
+            Meet Rex, your Bavarian German Shepherd study buddy. Pick a character &amp; real-world scene to generate A1–C2 German stories with karaoke audio, practice Goethe Reading &amp; Listening tests, check de-DE pronunciation, and pin vocabulary widgets.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="https://apps.apple.com/app/id6745645182" target="_blank" rel="noopener">
+               <span data-lang="vi">Tải miễn phí trên App Store</span>
+              <span data-lang="en">Download Free on App Store</span>
+            </a>
+            <a class="btn btn-secondary" href="#features">
+              <span data-lang="vi">Xem tính năng v8.0</span>
+              <span data-lang="en">Explore v8.0 Features</span>
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <span>✓ <span data-lang="vi">Tạo truyện miễn phí mỗi ngày</span><span data-lang="en">Free daily AI stories</span></span>
+            <span>✓ <span data-lang="vi">100% giải thích tiếng Việt &amp; Anh</span><span data-lang="en">Bilingual EN &amp; VI UI</span></span>
+            <span>✓ <span data-lang="vi">Giá sinh viên từ 25k/tháng</span><span data-lang="en">Plans from $0.99/mo</span></span>
+          </div>
+        </div>
+
+        <!-- LIVE KARAOKE SCRAPBOOK PREVIEW -->
+        <div class="scrapbook-card" aria-label="Interactive Story Preview">
+          <div class="demo-header">
+            <span class="sticker">
+              <span data-lang="vi">Bối cảnh Ausbildung</span>
+              <span data-lang="en">Real-Life Scene</span>
+            </span>
+            <div class="demo-scene-pills">
+              <span class="scene-tag active-scene">🏥 Hospital</span>
+              <span class="scene-tag">👩‍⚕️ Nurse</span>
+              <span class="scene-tag">B1</span>
+            </div>
+          </div>
+
+          <div class="demo-story-box">
+            <p class="demo-story-title">📖 Lisa im Krankenhaus</p>
+            <p class="karaoke-line" id="karaokeLine">
+              <span class="karaoke-word is-lit">Guten</span>
+              <span class="karaoke-word">Tag!</span>
+              <span class="karaoke-word">Ich</span>
+              <span class="karaoke-word">bin</span>
+              <span class="karaoke-word">Lisa</span>
+              <span class="karaoke-word">und</span>
+              <span class="karaoke-word">messe</span>
+              <span class="karaoke-word">jetzt</span>
+              <span class="karaoke-word">Ihren</span>
+              <span class="karaoke-word">Blutdruck.</span>
+            </p>
+            <p class="demo-translation">
+              <span data-lang="vi">🇻🇳 Xin chào! Tôi là Lisa và bây giờ tôi sẽ đo huyết áp cho ông/bà.</span>
+              <span data-lang="en">🇬🇧 Good day! I am Lisa and I will measure your blood pressure now.</span>
+            </p>
+          </div>
+
+          <div class="demo-footer">
+            <div class="mascot-chip">
+              <img src="assets/rex-mascot.png" alt="Rex the German Shepherd mascot" />
+              <span>
+                <span data-lang="vi">🔊 Giọng đọc Google TTS<br />+ Trắc nghiệm &amp; Xếp câu</span>
+                <span data-lang="en">🔊 Google Cloud TTS<br />+ Quiz &amp; Word-Order Game</span>
+              </span>
+            </div>
+            <span class="pill-badge">Goethe B1 ✓</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY REX FOR VIETNAM -->
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <span class="sticker">
+            <span data-lang="vi">Vì sao người học chọn Rex?</span>
+            <span data-lang="en">Why Learners Switch to Rex</span>
+          </span>
+          <h2 data-lang="vi">Giải quyết đúng nỗi đau của người Việt tự học tiếng Đức</h2>
+          <h2 data-lang="en">Built for real German fluency — without textbook burnout</h2>
+          <p data-lang="vi">Không cần dịch vòng qua tiếng Anh, không học vẹt flashcard rời rạc, và không lo phí đắt đỏ.</p>
+          <p data-lang="en">Context-rich stories, clear grammar, Goethe exam readiness, and fair pricing in one cozy app.</p>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card">
+            <div class="why-icon">🇻🇳</div>
+            <h3 data-lang="vi">Học thẳng bằng tiếng Việt</h3>
+            <h3 data-lang="en">Full English &amp; Vietnamese Support</h3>
+            <p data-lang="vi">Nhiều app lớn không có khóa tiếng Đức cho người Việt. Rex hỗ trợ giao diện, dịch truyện và giải thích ngữ pháp song ngữ Việt–Anh rõ ràng.</p>
+            <p data-lang="en">Switch seamlessly between English and Vietnamese UI, story translations, and vocabulary meanings anytime.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="why-icon">🏥</div>
+            <h3 data-lang="vi">Sát thực tế đi Ausbildung</h3>
+            <h3 data-lang="en">Workplace &amp; Ausbildung Ready</h3>
+            <p data-lang="vi">Tạo câu chuyện ngay trong Bệnh viện, Nhà máy, Nhà hàng, Quán cà phê hay Siêu thị để phản xạ đúng tình huống khi sang Đức.</p>
+            <p data-lang="en">Generate stories set in hospitals, factories, cafés, supermarkets, and bus stops to build practical confidence.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="why-icon">💸</div>
+            <h3 data-lang="vi">Minh bạch &amp; vừa túi tiền</h3>
+            <h3 data-lang="en">Transparent, Student-Friendly</h3>
+            <p data-lang="vi">Tạo truyện miễn phí mỗi ngày. Gói tháng rõ ràng từ ~25k VNĐ/tháng — không bẫy tự động trừ gói năm tiền triệu.</p>
+            <p data-lang="en">Enjoy daily free stories and affordable monthly plans starting at $0.99/mo — cancel anytime in Apple Settings.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 CORE FEATURES -->
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="sticker">Version 8.0</span>
+          <h2 data-lang="vi">Trọn bộ 6 công cụ tự học tiếng Đức A1–C2</h2>
+          <h2 data-lang="en">Everything you need from A1 to C2 in one scrapbook</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-badge">AI Story Creator</span>
+            <h3 data-lang="vi">Tạo truyện AI + Karaoke Audio</h3>
+            <h3 data-lang="en">Custom AI Stories + Karaoke Sync</h3>
+            <p data-lang="vi">Chọn nhân vật &amp; bối cảnh, AI tạo truyện đúng trình độ A1–C2 kèm giọng đọc Google Cloud TTS tô sáng từng từ, trắc nghiệm và trò chơi sắp xếp câu.</p>
+            <p data-lang="en">Pick a character and scene to generate A1–C2 German stories with Google Cloud TTS narration, live karaoke word highlighting, quiz, and word-order game.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-badge">Goethe Prep</span>
+            <h3 data-lang="vi">Luyện đề Goethe Đọc &amp; Nghe</h3>
+            <h3 data-lang="en">Goethe Reading &amp; Listening Tests</h3>
+            <p data-lang="vi">Thực hành đề Lesen &amp; Hören do AI tạo kèm audio chuẩn và chấm điểm tức thì, giúp bạn làm quen áp lực phòng thi B1/B2.</p>
+            <p data-lang="en">Practice AI-generated Reading (Lesen) and Listening (Hören) exam tasks with natural German audio and instant scoring.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-badge">A1–C2 Syllabus</span>
+            <h3 data-lang="vi">Chủ đề &amp; Ngữ pháp bài bản</h3>
+            <h3 data-lang="en">Topics &amp; Grammar (A1–C2)</h3>
+            <p data-lang="vi">Từ mạo từ der/die/das, Akkusativ/Dativ đến Konjunktiv II cùng các chủ đề công việc, phỏng vấn, thuê nhà có ví dụ và âm thanh.</p>
+            <p data-lang="en">Curated everyday, workplace, and academic topics paired with clear grammar guides, examples, and audio playback.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-badge">Speaking &amp; Widget</span>
+            <h3 data-lang="vi">Phát âm de-DE &amp; Widget iPhone</h3>
+            <h3 data-lang="en">de-DE Speaking &amp; Home Widget</h3>
+            <p data-lang="vi">Từ mới tự động lưu vào sổ từ vựng. Luyện nói nhận diện giọng chuẩn Đức (de-DE) và ghim từ vựng lên màn hình chính iPhone.</p>
+            <p data-lang="en">Auto-saved vocabulary with German (de-DE) speech recognition plus a Home Screen Widget to review words effortlessly.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-badge">Ausbildung &amp; News</span>
+            <h3 data-lang="vi">Cẩm nang Ausbildung &amp; Tin tức</h3>
+            <h3 data-lang="en">Ausbildung Hub &amp; Daily News</h3>
+            <p data-lang="vi">Tổng hợp thông tin hữu ích cho hành trình du học nghề Đức cùng bản tin tiếng Đức chọn lọc cập nhật mỗi ngày.</p>
+            <p data-lang="en">Practical guides for vocational training in Germany paired with fresh daily German news for real-world reading.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-badge">Bilingual EN | VI</span>
+            <h3 data-lang="vi">Chuyển đổi Việt – Anh 1 chạm</h3>
+            <h3 data-lang="en">Instant EN / VI Switching</h3>
+            <p data-lang="vi">Phù hợp cả người mới bắt đầu cần giải thích tiếng Việt lẫn học viên muốn chuyển sang môi trường tiếng Anh khi lên trình độ cao.</p>
+            <p data-lang="en">Toggle interface language and translations between English and Vietnamese whenever you like inside Settings.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="sticker">
+            <span data-lang="vi">Học miễn phí mỗi ngày</span>
+            <span data-lang="en">Start Free Today</span>
+          </span>
+          <h2 data-lang="vi">Gói cước rõ ràng, vừa túi tiền học viên</h2>
+          <h2 data-lang="en">Simple, transparent plans</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan-card">
+            <h3 class="plan-name">Free</h3>
+            <p class="plan-price">0₫ <small>/ $0</small></p>
+            <ul class="plan-list">
+              <li><span data-lang="vi">Tạo truyện AI miễn phí mỗi ngày</span><span data-lang="en">Daily free AI stories</span></li>
+              <li><span data-lang="vi">Từ vựng, Ngữ pháp &amp; Widget</span><span data-lang="en">Vocab, Grammar &amp; Widget</span></li>
+              <li><span data-lang="vi">Tin tức &amp; Cẩm nang Ausbildung</span><span data-lang="en">Daily News &amp; Ausbildung Hub</span></li>
+            </ul>
+          </article>
+
+          <article class="plan-card">
+            <h3 class="plan-name">Basic</h3>
+            <p class="plan-price">$0.99 <small>/<span data-lang="vi">tháng</span><span data-lang="en">mo</span></small></p>
+            <ul class="plan-list">
+              <li><span data-lang="vi">Tối đa 5 truyện AI / ngày</span><span data-lang="en">Up to 5 AI stories / day</span></li>
+              <li><span data-lang="vi">Giọng đọc tiếng Đức chuẩn</span><span data-lang="en">German voice narration</span></li>
+              <li><span data-lang="vi">Danh sách từ vựng sau mỗi truyện</span><span data-lang="en">Vocabulary list per story</span></li>
+            </ul>
+          </article>
+
+          <article class="plan-card featured">
+            <span class="feature-badge"><span data-lang="vi">Phổ biến nhất</span><span data-lang="en">Most Popular</span></span>
+            <h3 class="plan-name">Standard</h3>
+            <p class="plan-price">$1.99 <small>/<span data-lang="vi">tháng</span><span data-lang="en">mo</span></small></p>
+            <ul class="plan-list">
+              <li><span data-lang="vi">Tối đa 10 truyện AI / ngày</span><span data-lang="en">Up to 10 AI stories / day</span></li>
+              <li><span data-lang="vi">Mở khóa thêm nhân vật &amp; bối cảnh</span><span data-lang="en">More characters &amp; scenes</span></li>
+              <li><span data-lang="vi">Giọng đọc chất lượng cao hơn</span><span data-lang="en">Higher-quality voice narration</span></li>
+            </ul>
+          </article>
+
+          <article class="plan-card">
+            <h3 class="plan-name">Premium</h3>
+            <p class="plan-price">$2.99 <small>/<span data-lang="vi">tháng</span><span data-lang="en">mo</span></small></p>
+            <ul class="plan-list">
+              <li><span data-lang="vi">Tối đa 15 truyện AI / ngày</span><span data-lang="en">Up to 15 AI stories / day</span></li>
+              <li><span data-lang="vi">Mở khóa thêm nhân vật &amp; bối cảnh</span><span data-lang="en">More characters &amp; scenes</span></li>
+              <li><span data-lang="vi">Giọng đọc chất lượng cao hơn</span><span data-lang="en">Higher-quality voice narration</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="pricing-footnote">
+          <span data-lang="vi">* Giá bằng VNĐ hiển thị chính xác theo tỷ giá App Store Việt Nam khi thanh toán. Gói tự động gia hạn trừ khi hủy ít nhất 24 giờ trước khi kết thúc chu kỳ hiện tại trong Cài đặt Apple ID. Xem thêm <a href="TermOfService.html">Điều khoản sử dụng</a>.</span>
+          <span data-lang="en">* Local currency pricing is displayed inside the App Store at checkout. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period in your Apple ID Settings. See <a href="TermOfService.html">Terms of Service</a>.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-lang="vi">Câu hỏi thường gặp</h2>
+          <h2 data-lang="en">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span data-lang="vi">Người mới học từ con số 0 (A1) có dùng được không?</span>
+              <span data-lang="en">Is German with Rex suitable for complete beginners (A1)?</span>
+            </summary>
+            <p data-lang="vi">Có! Bạn chỉ cần chọn trình độ A1 trong ứng dụng. Toàn bộ truyện AI, ngữ pháp (mạo từ der/die/das, chia động từ…) và từ vựng sẽ tự động điều chỉnh ngắn gọn, kèm dịch tiếng Việt rõ ràng.</p>
+            <p data-lang="en">Yes! Select A1 in the app and AI stories, vocabulary, and grammar explanations will adapt to simple beginner German with bilingual English/Vietnamese translations.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-lang="vi">App có hỗ trợ ôn thi Goethe B1/B2 đi Ausbildung không?</span>
+              <span data-lang="en">Does it help with Goethe B1/B2 &amp; Ausbildung preparation?</span>
+            </summary>
+            <p data-lang="vi">Có! Rex có mục Luyện thi Goethe (Đọc &amp; Nghe) chấm điểm tức thì, cẩm nang Ausbildung và cho phép bạn tạo truyện theo bối cảnh Bệnh viện, Nhà hàng, Nhà máy để luyện phản xạ từ vựng chuyên ngành.</p>
+            <p data-lang="en">Yes! Rex includes AI-generated Goethe Reading &amp; Listening practice tests with instant scoring, an Ausbildung Info Hub, and workplace scenes like Hospital, Restaurant, and Factory.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-lang="vi">Làm sao để hủy gói đăng ký hoặc khôi phục giao dịch?</span>
+              <span data-lang="en">How do I cancel a subscription or restore purchases?</span>
+            </summary>
+            <p data-lang="vi">Mọi giao dịch đều do Apple xử lý an toàn. Bạn có thể hủy bất kỳ lúc nào tại Cài đặt iPhone → Apple ID → Gói đăng ký, hoặc bấm "Restore Purchases" ngay trong màn hình nâng cấp của app.</p>
+            <p data-lang="en">All billing is handled securely by Apple. Manage or cancel anytime in iPhone Settings → Apple ID → Subscriptions, or tap "Restore Purchases" on the app's subscription screen.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section>
+      <div class="container">
+        <div class="cta-banner">
+          <h2 data-lang="vi">Bắt đầu câu chuyện tiếng Đức đầu tiên cùng Rex ngay hôm nay!</h2>
+          <h2 data-lang="en">Create your first German story with Rex today!</h2>
+          <p data-lang="vi">Tải miễn phí trên iPhone &amp; iPad — chỉ 10 phút mỗi ngày để tự tin đọc, nghe, nói và chinh phục chứng chỉ Goethe.</p>
+          <p data-lang="en">Free on iPhone &amp; iPad — spend 10 cozy minutes a day building real A1–C2 German reading, listening, and speaking skills.</p>
+          <a class="btn btn-gold" href="https://apps.apple.com/app/id6745645182" target="_blank" rel="noopener">
+             <span data-lang="vi">Tải trên App Store</span>
+            <span data-lang="en">Download on the App Store</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong>German with Rex</strong> — <span data-lang="vi">Học Tiếng Đức cùng Rex</span><span data-lang="en">Bilingual German Learning (A1–C2)</span>
+        </div>
+        <div class="footer-links">
+          <a href="PrivacyPolicy.html"><span data-lang="vi">Chính sách bảo mật</span><span data-lang="en">Privacy Policy</span></a>
+          <a href="TermOfService.html"><span data-lang="vi">Điều khoản sử dụng</span><span data-lang="en">Terms of Service</span></a>
+          <a href="https://apps.apple.com/app/id6745645182" target="_blank" rel="noopener">App Store</a>
+          <a href="mailto:diepchilykieu@gmail.com">diepchilykieu@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        <span data-lang="vi">© 2026 German with Rex. Ứng dụng học tập độc lập và không liên kết, tài trợ hay được bảo trợ bởi Viện Goethe (Goethe-Institut) hoặc telc gGmbH.</span>
+        <span data-lang="en">© 2026 German with Rex. Independent language-learning application; not affiliated with, sponsored by, or endorsed by the Goethe-Institut or telc gGmbH.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Language switcher (defaults to VI; respects ?lang=en or saved preference)
+      const params = new URLSearchParams(window.location.search);
+      const saved = localStorage.getItem("rex_lang");
+      const initial = params.get("lang") === "en" ? "en" : (params.get("lang") === "vi" ? "vi" : (saved || "vi"));
+
+      function applyLang(lang) {
+        document.body.classList.remove("lang-vi", "lang-en");
+        document.body.classList.add("lang-" + lang);
+        document.documentElement.lang = lang;
+        localStorage.setItem("rex_lang", lang);
+        document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-set-lang") === lang);
+        });
+      }
+
+      document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyLang(btn.getAttribute("data-set-lang"));
+        });
+      });
+
+      applyLang(initial);
+
+      // Gentle karaoke word highlight preview loop
+      const words = document.querySelectorAll("#karaokeLine .karaoke-word");
+      let idx = 0;
+      if (words.length > 0) {
+        setInterval(function () {
+          words.forEach(function (w, i) { w.classList.toggle("is-lit", i === idx); });
+          idx = (idx + 1) % words.length;
+        }, 550);
+      }
+    })();
+  </script>
+</body>
 </html>
